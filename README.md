@@ -147,6 +147,15 @@ Aquest projecte inclou un agent d'IA per ajudar-te a aprendre. Fes-lo servir com
 
 Interacciona amb l'agent de manera respectuosa i responsable. No el facis servir per generar contingut abusiu o assetjador, demanar instruccions perjudicials o insegures, o donar suport a activitats no ètiques. Segueix les polítiques d'integritat acadèmica de la universitat: l'agent pot ajudar-te a aprendre, explicar conceptes o identificar errors, però no s'ha d'utilitzar per completar treballs avaluats o obtenir un avantatge injust, tret que el teu professor l'hagi permès explícitament. Quan tinguis dubtes, tracta la IA com un assistent d'aprenentatge en lloc d'una font autoritària o un substitut del teu propi treball.
 
+## ✍️ Citació bibliogràfica
+
+> P. J. Martinez-Ferrer, A. Fernández, "Exploració de l'aprenentatge actiu mitjançant intel·ligència artificial agèntica: Disseny d'un agent docent per a ensenyar la vectorització de RISC-V". Projecte d'innovació docent, Postgrau STEAM, Universitat Politècnica de Catalunya - BarcelonaTech (UPC), Defensat el 6 de juliol de 2026. <https://doi.org/10.5281/zenodo.24446613>
+
+## 👏 Agraïments
+
+Aquest treball ha estat finançat en part per la Universitat Politècnica de
+Catalunya - BarcelonaTech (UPC) [grant number ALECTORS-2025-R-02883].
+
 ## 🔒 Llicència
 
 Aquest projecte està llicenciat sota la Llicència Pública General GNU versió 3.0 o posterior (GPL-3.0-or-later). Consulteu el fitxer [LICENSE](LICENSE) per a més detalls.
